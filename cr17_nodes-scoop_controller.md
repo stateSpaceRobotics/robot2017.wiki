@@ -1,0 +1,1 @@
+Takes in high level commands from the controller and translates them to lower level commands
