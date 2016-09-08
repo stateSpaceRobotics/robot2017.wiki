@@ -1,0 +1,1 @@
+Takes in the LIDAR scan and determines the location of the beacon.
