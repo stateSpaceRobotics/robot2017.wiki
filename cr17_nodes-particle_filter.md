@@ -1,0 +1,1 @@
+Use a particle filter to keep track of the pose of the robot.  If the ARUCO has a pose, just use that, otherwise use the other sources.
