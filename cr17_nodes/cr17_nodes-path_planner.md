@@ -1,1 +1,1 @@
-Takes in the map and finds a path through the obstacles.
+Takes in a map in the form of a [Occupancy Grid](http://docs.ros.org/api/nav_msgs/html/msg/OccupancyGrid.html) and publishes a [Path](http://docs.ros.org/api/nav_msgs/html/msg/Path.html) through the obstacles.
