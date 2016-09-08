@@ -13,3 +13,4 @@
 * [plane_detector](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-plane_detector)
 * [scoop_controller](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-scoop_controller)
 * [stuck_detector](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-stuck_detector)
+* [mbed_interface](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-mbed_interface)
