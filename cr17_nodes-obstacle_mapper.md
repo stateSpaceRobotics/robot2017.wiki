@@ -1,0 +1,1 @@
+Takes in the obstacles and the current pose, and builds a map with the position of the obstacles, which it then publishes.
