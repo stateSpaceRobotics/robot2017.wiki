@@ -1,3 +1,6 @@
+**general**
+* [Branching Policies](https://github.com/stateSpaceRobotics/robot2017/wiki/Branching-Policies)
+* [Coding Standards](https://github.com/stateSpaceRobotics/robot2017/wiki/Coding-Standards)
 **CR17**
 * [Architecture](https://github.com/stateSpaceRobotics/robot2017/wiki/CR17-Architecture)
 * [beacon_detector](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-beacon_detector)
