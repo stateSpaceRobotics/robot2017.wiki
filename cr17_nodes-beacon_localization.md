@@ -1,4 +1,4 @@
-Takes in the LIDAR scan and determines the location of the beacon.
+Takes in the LIDAR scan and determines the location of the robot based off the beacon.
 
 The scan input is of type [sensor_msgs/LaserScan](http://docs.ros.org/api/sensor_msgs/html/msg/LaserScan.html).
 
