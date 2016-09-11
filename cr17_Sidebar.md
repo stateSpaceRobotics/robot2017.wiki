@@ -3,6 +3,7 @@
 * [Coding Standards](https://github.com/stateSpaceRobotics/robot2017/wiki/Coding-Standards)
 
 **CR17**
+* [cr17 setup](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17-setup)
 * [Architecture](https://github.com/stateSpaceRobotics/robot2017/wiki/CR17-Architecture)
 * [beacon_localization](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-beacon_localization)
 * [hlsm](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-hlsm)
