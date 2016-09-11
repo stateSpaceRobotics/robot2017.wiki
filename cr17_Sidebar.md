@@ -4,7 +4,7 @@
 
 **CR17**
 * [Architecture](https://github.com/stateSpaceRobotics/robot2017/wiki/CR17-Architecture)
-* [beacon_detector](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-beacon_detector)
+* [beacon_localizer](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-beacon_localizer)
 * [hlsm](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-hlsm)
 * [navigator](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-navigator)
 * [obstacle_mapper](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17_nodes-obstacle_mapper)
