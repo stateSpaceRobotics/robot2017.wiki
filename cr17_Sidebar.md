@@ -1,6 +1,7 @@
 **general**
 * [Branching Policies](https://github.com/stateSpaceRobotics/robot2017/wiki/Branching-Policies)
 * [Coding Standards](https://github.com/stateSpaceRobotics/robot2017/wiki/Coding-Standards)
+* [Simulation Setup](https://github.com/stateSpaceRobotics/robot2017/wiki/Simulation-setup)
 
 **CR17**
 * [cr17 setup](https://github.com/stateSpaceRobotics/robot2017/wiki/cr17-setup)
