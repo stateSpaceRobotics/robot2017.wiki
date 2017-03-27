@@ -10,7 +10,11 @@ For using the augmented reality marker stack, the ar_sys package is needed.  Thi
 
 `sudo apt-get install ros-indigo-ar-sys`
 
+For installing the nav-stack, run the following command form anywhere in the terminal:
+
+'sudo apt-get install ros-indigo-navigation'
+
 
 Combined:
 
-`sudo apt-get install ros-indigo-joy ros-indigo-ar-sys`
+`sudo apt-get install ros-indigo-joy ros-indigo-ar-sys ros-indigo-navigation`
