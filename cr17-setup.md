@@ -12,7 +12,7 @@ For using the augmented reality marker stack, the ar_sys package is needed.  Thi
 
 For installing the nav-stack, run the following command form anywhere in the terminal:
 
-'sudo apt-get install ros-indigo-navigation ros-indigo-teb-local-planner'
+`sudo apt-get install ros-indigo-navigation ros-indigo-teb-local-planner`
 
 
 Combined:
